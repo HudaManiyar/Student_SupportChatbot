@@ -117,6 +117,4 @@ results/              evaluation tables, chart, training loss
 * Model 3 logs each request to `logs/requests.jsonl` and feedback to `logs/feedback.jsonl`
   (both created when the app runs; not stored in the repo).
 
----
 
-Built by Huda Maniyar as an MLOps project at CHRIST (Deemed to be University).
