@@ -1,0 +1,17 @@
+[
+ {"question":"Can I sit for finals if I bunked a lot of classes?","source":"03_attendance.md"},
+ {"question":"I was in hospital for two weeks and missed lectures, what now?","source":"03_attendance.md"},
+ {"question":"How are my marks split between internals and the final paper?","source":"04_examinations.md"},
+ {"question":"I think my paper was under-marked, can it be checked again?","source":"04_examinations.md"},
+ {"question":"Is there any money help for students from poor families?","source":"05_fees_scholarships.md"},
+ {"question":"How long can I keep a borrowed textbook?","source":"06_library.md"},
+ {"question":"Seniors are bullying freshers in my block, whom do I tell?","source":"07_hostel_campus_life.md"},
+ {"question":"I feel anxious and low all the time, who can I talk to?","source":"08_student_support.md"},
+ {"question":"Companies coming to campus for jobs - how do I take part?","source":"09_placements.md"},
+ {"question":"I can't log in to Knowledge Pro anymore","source":"10_it_services_portal.md"},
+ {"question":"Need a letter proving I study here for my visa","source":"11_certificates_documents.md"},
+ {"question":"Which entrance test do I write to join a PG course?","source":"02_admissions.md"},
+ {"question":"Who runs the university and when did it start?","source":"01_about_university.md"},
+ {"question":"Can I get the internet on my laptop in campus?","source":"10_it_services_portal.md"},
+ {"question":"What if I flunk a subject this semester?","source":"04_examinations.md"}
+]

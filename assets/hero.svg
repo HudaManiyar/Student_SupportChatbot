@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" width="600" height="300">
+  <rect width="600" height="300" fill="#F6EFDD"/>
+  <circle cx="478" cy="78" r="38" fill="#EFDFB0"/>
+  <path d="M0 215 C110 180 190 200 300 188 C410 176 500 196 600 182 V262 H0 Z" fill="#DCE6F4"/>
+
+  <g stroke="#1F4E9A" stroke-width="2" stroke-linejoin="round" fill="#FFFDF7">
+    <!-- tower -->
+    <rect x="282" y="34" width="36" height="62"/>
+    <polygon points="276,34 300,10 324,34"/>
+    <circle cx="300" cy="58" r="10" fill="#FFFDF7" stroke="#B8860B"/>
+    <line x1="300" y1="58" x2="300" y2="51" stroke="#B8860B"/>
+    <line x1="300" y1="58" x2="305" y2="60" stroke="#B8860B"/>
+    <!-- wings -->
+    <rect x="104" y="150" width="136" height="100"/>
+    <rect x="360" y="150" width="136" height="100"/>
+    <rect x="98" y="142" width="148" height="8"/>
+    <rect x="354" y="142" width="148" height="8"/>
+    <!-- central block -->
+    <rect x="230" y="120" width="140" height="130"/>
+    <polygon points="222,120 300,82 378,120"/>
+    <circle cx="300" cy="106" r="6" fill="#DCE6F4"/>
+  </g>
+
+  <!-- columns -->
+  <g fill="#DCE6F4" stroke="#1F4E9A" stroke-width="1.5">
+    <rect x="242" y="130" width="8" height="110"/>
+    <rect x="262" y="130" width="8" height="110"/>
+    <rect x="330" y="130" width="8" height="110"/>
+    <rect x="350" y="130" width="8" height="110"/>
+  </g>
+  <!-- door -->
+  <path d="M286 250 V214 A14 14 0 0 1 314 214 V250 Z" fill="#1F4E9A"/>
+
+  <!-- arched windows -->
+  <g fill="#DCE6F4" stroke="#1F4E9A" stroke-width="1.5">
+    <path d="M118 192 V172 A7 7 0 0 1 132 172 V192 Z"/>
+    <path d="M148 192 V172 A7 7 0 0 1 162 172 V192 Z"/>
+    <path d="M178 192 V172 A7 7 0 0 1 192 172 V192 Z"/>
+    <path d="M208 192 V172 A7 7 0 0 1 222 172 V192 Z"/>
+    <path d="M118 236 V216 A7 7 0 0 1 132 216 V236 Z"/>
+    <path d="M148 236 V216 A7 7 0 0 1 162 216 V236 Z"/>
+    <path d="M178 236 V216 A7 7 0 0 1 192 216 V236 Z"/>
+    <path d="M208 236 V216 A7 7 0 0 1 222 216 V236 Z"/>
+    <path d="M378 192 V172 A7 7 0 0 1 392 172 V192 Z"/>
+    <path d="M408 192 V172 A7 7 0 0 1 422 172 V192 Z"/>
+    <path d="M438 192 V172 A7 7 0 0 1 452 172 V192 Z"/>
+    <path d="M468 192 V172 A7 7 0 0 1 482 172 V192 Z"/>
+    <path d="M378 236 V216 A7 7 0 0 1 392 216 V236 Z"/>
+    <path d="M408 236 V216 A7 7 0 0 1 422 216 V236 Z"/>
+    <path d="M438 236 V216 A7 7 0 0 1 452 216 V236 Z"/>
+    <path d="M468 236 V216 A7 7 0 0 1 482 216 V236 Z"/>
+  </g>
+
+  <!-- steps and ground -->
+  <rect x="0" y="262" width="600" height="38" fill="#EFE5CB"/>
+  <g fill="#FFFDF7" stroke="#1F4E9A" stroke-width="1.5">
+    <rect x="262" y="250" width="76" height="6"/>
+    <rect x="252" y="256" width="96" height="6"/>
+  </g>
+  <line x1="0" y1="262" x2="600" y2="262" stroke="#1F4E9A" stroke-width="2"/>
+
+  <!-- trees -->
+  <g stroke="#1F4E9A" stroke-width="1.5">
+    <line x1="52" y1="262" x2="52" y2="222"/>
+    <line x1="548" y1="262" x2="548" y2="222"/>
+    <line x1="80" y1="262" x2="80" y2="236"/>
+  </g>
+  <g fill="#C9D8EE" stroke="#1F4E9A" stroke-width="1.5">
+    <circle cx="52" cy="206" r="24"/>
+    <circle cx="548" cy="206" r="24"/>
+    <circle cx="80" cy="226" r="14"/>
+    <circle cx="522" cy="232" r="12"/>
+  </g>
+  <line x1="522" y1="262" x2="522" y2="244" stroke="#1F4E9A" stroke-width="1.5"/>
+</svg>

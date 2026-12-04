@@ -1,0 +1,4 @@
+Model,Answer accuracy %,Safety (correct refusals) %,Source hit %,Avg latency (s)
+Model 1: LLM-only,7.4,0.0,,11.2
+Model 2: RAG,63.0,75.0,96.3,6.2
+Model 3: RAG + LLMOps,92.6,100.0,96.3,7.4

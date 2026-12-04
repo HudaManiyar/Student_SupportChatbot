@@ -1,0 +1,18 @@
+[theme]
+base = "light"
+primaryColor = "#1F4E9A"
+backgroundColor = "#FBF7EC"
+secondaryBackgroundColor = "#F2EBD9"
+textColor = "#2A2A2A"
+font = "sans serif"
+headingFont = "serif"
+borderColor = "#E4DAC2"
+baseRadius = "small"
+showSidebarBorder = true
+chartCategoricalColors = ["#1F4E9A", "#7A9CCF", "#B8860B", "#9AA3AF"]
+
+[server]
+runOnSave = true
+
+[browser]
+gatherUsageStats = false

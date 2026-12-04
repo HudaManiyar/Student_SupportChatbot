@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Runtime logs (questions asked in the app, feedback, training/eval output)
+logs/
+
+# Large or personal files kept out of the repo
+*.mp4
+*.mov
+demo_linkedin_cover.png
+VIVA_NOTES.md
+
+# Optional local hero photo (the built-in assets/hero.svg is used otherwise)
+assets/hero.jpg
+assets/hero.jpeg
+assets/hero.png
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
